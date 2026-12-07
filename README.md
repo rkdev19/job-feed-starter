@@ -10,4 +10,4 @@ python app.py        # http://localhost:8000/jobs?city=Pune&q=analyst
 
 `GET /jobs` params: `city` (aliases ok: bangalore, gurgaon…), `q` (substring of title, case-insensitive), `fresher` (default `true`). Returns JSON sorted newest first.
 
-Deploy: `vercel` from the repo root (uses `api/index.py` + `vercel.json`). See `NOTES.md` for what changed.
+Deploy: import the repo on Vercel; it detects Flask from `app.py` automatically. See `NOTES.md` for what changed.
